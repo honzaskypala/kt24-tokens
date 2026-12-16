@@ -6,6 +6,8 @@ You can download Kill Team Lite rules for free from Games Workshop site, you can
 
 While there are STL models for you to 3D print the tokens, this PDF is the cheapest way to get the tokens for your games. Just print two pages on a colour printer and cut them out with scissors. Voila! You can play your Kill Team games with the generic tokens.
 
+**Update**: Added tokens for Angels of Death and for Plague Marine Kill Teams.
+
 ![Tokens](img/ktt.jpg)
 
 ## Disclaimer
